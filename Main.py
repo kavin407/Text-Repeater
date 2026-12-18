@@ -1,6 +1,6 @@
 #Text Repeater
 print("Text Repeater")
-text=input("Enter the Text")
+text=input("Enter the Text: ")
 count=int(input("Enter how many times want to repeat:"))
 class logic:
     def function(self,text,count):
