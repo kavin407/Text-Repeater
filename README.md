@@ -66,7 +66,7 @@ This project is created for Python beginners to understand loops, functions, cla
 
 ## 👨‍💻 Author
 
-Python Beginner Project
+[kavin407](https://github.com/kavin407)
 
 ## 📄 License
 
