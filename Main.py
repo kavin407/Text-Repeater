@@ -7,5 +7,4 @@ class logic:
         for i in range(count):
             print(text)
 a1=logic()
-a1.function
-
+a1.function(text,count)
